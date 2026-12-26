@@ -211,4 +211,7 @@ Example View:
 ## Citation
 
 If you use BRAID in your research, please cite our paper:
-> *   
+> ```
+> Huang, Y., & Huang, W. (2026).
+> [Annotating DNA variants on haplotypes](https://doi.org/10.64898/2026.12.12.773600).bioRxiv.
+> ```
